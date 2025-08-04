@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="home-container">
+        <h2>📚 Welcome to BookHub 📚</h2>
+        <p>Your personal space to discover, research, and upload novels or academic works.</p>
+        <p>Join our community of passionate readers, researchers, and writers today. 📖✨</p>
+        <p>Manage your books, share your thoughts, and upgrade intellectually — all in one place.</p>
+        {% if 'username' in session %}
+            <p>Hello, {{ session['username'] }}! You are logged in.</p>
+            <a href="/dashboard">📂 Go to Dashboard</a> | <a href="/logout">🚪 Logout</a>
+        {% else %}
+            <p><a href="/login">🔑 Login</a> or <a href="/register">📝 Register</a> to get started!</p>
+        {% endif %}
+    </div>
+</body>
+</html>

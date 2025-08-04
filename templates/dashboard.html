@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="dashboard-card">
+        <h2>🎉 Hurray! Welcome to your Dashboard 🎉</h2>
+        <p>Hello, {{ session['username'] }}! ✅ Login successful.</p>
+        <p>📚 Make the next step to upgrade intellectually 📚</p>
+        <p>You can add more features here like uploading books, sharing ideas, and more.</p>
+        <a href="/">🏠 Go to Home</a> | <a href="/logout">🚪 Logout</a>
+    </div>
+</body>
+</html>
